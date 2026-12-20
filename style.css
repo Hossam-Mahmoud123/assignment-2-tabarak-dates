@@ -2,8 +2,8 @@
   box-sizing: border-box;
 }
 
-html{
- scroll-behavior: smooth;         /*  انا عارف اننا لسه مخدناش دي بس انا بحثت عنها وعملتها عشان الشكل بس مش اكتر  */
+html {
+  scroll-behavior: smooth; /*  انا عارف اننا لسه مخدناش دي بس انا بحثت عنها وعملتها عشان الشكل بس مش اكتر  */
 }
 
 body {
@@ -136,7 +136,7 @@ body {
 .right-section h2 span {
   color: #9a6b1f;
 }
-.descriprion {
+.description {
   color: #5c4d3c;
   line-height: 1.5;
   margin-bottom: 18px;
@@ -759,7 +759,7 @@ body {
 
 .footer {
   width: 100%;
-  height: 70vh;
+  height: auto;
   background-color: #2b2118;
   color: #faf7f2;
   border: 2px solid #9a6b1f;
@@ -869,4 +869,163 @@ body {
   padding: 4px 8px;
   border-radius: 8px;
   object-fit: contain;
+}
+
+
+
+
+
+@media (max-width: 1024px) {
+  .container {
+    width: 92%;
+  }
+
+  .feature-card {
+    width: calc((100% - 20px) / 2);
+  }
+
+  .card-products {
+    width: calc((100% - 20px) / 2);
+  }
+
+  .rating-section {
+    flex-direction: column;
+  }
+
+  .left-rating {
+    width: 100%;
+    position: static;
+  }
+
+  .right-rating {
+    width: 100%;
+  }
+
+  .footer-1 {
+    width: calc((100% - 35px) / 2);
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 18px;
+  }
+
+  .left-nav h1 {
+    font-size: 20px;
+    margin: 0;
+  }
+
+  .right-nav ul {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .right-nav ul li a {
+    font-size: 13px;
+    padding: 4px 8px;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    padding: 20px;
+    margin: 125px 12px 20px;
+    gap: 20px;
+  }
+
+  .right-section h2 {
+    font-size: 26px;
+  }
+
+  .buy-btn:hover,
+  .add-btn:hover,
+  .btn-reviews .btn-1:hover,
+  .products a.view:hover {
+    transform: none;
+  }
+
+  .key-features,
+  .promo-banner,
+  .rating,
+  .products {
+    margin: 20px 12px;
+  }
+
+  .container {
+    width: 94%;
+    margin: 15px auto;
+  }
+
+  .feature-card {
+    width: 100%;
+  }
+
+  .promo-banner {
+    padding: 24px 20px;
+  }
+
+  .promo-banner h3 {
+    font-size: 24px;
+  }
+
+  .promo-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .rating {
+    padding: 24px 14px;
+  }
+
+  .customer-rating {
+    padding: 18px;
+  }
+
+  .left-customer,
+  .right-customer {
+    width: 100%;
+    text-align: left;
+  }
+
+  .btn-reviews .btn-1 {
+    width: 100%;
+  }
+
+  .card-products {
+    width: 100%;
+  }
+
+  .products a.view {
+    width: 80%;
+    margin: 20px auto 0;
+  }
+
+  .footer {
+    height: auto;
+    flex-direction: column;
+    padding: 35px 20px 20px;
+    gap: 24px;
+  }
+
+  .footer-1 {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .line-footer {
+    width: calc(100% - 40px);
+    margin: 0 auto;
+  }
+
+  .bottom-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 20px 24px;
+  }
 }
